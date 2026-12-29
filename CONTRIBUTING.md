@@ -26,6 +26,16 @@ Python application code lives under `src/atlas_ai_platform/`. Keep frontend code
 
 See [PEP 8](https://peps.python.org/pep-0008/) for more examples of Python style.
 
+### Run lint locally
+
+From the repository root, run `make lint` before committing your changes.
+
+```bash
+make lint
+```
+
+This runs the same Ruff lint and formatting checks as GitHub Actions.
+
 ## Create, commit, and push a branch
 
 From a clean working tree, create a local branch from the latest `main` on `origin`.
